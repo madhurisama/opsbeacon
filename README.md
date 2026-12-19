@@ -156,7 +156,17 @@ The backend route tests use mocked Mongoose models. They are not a substitute fo
 
 ## Screenshots
 
-Screenshots of the dashboard, service management, incident workflow, and analytics can be added here.
+### Dashboard
+![OpsBeacon Dashboard](https://raw.githubusercontent.com/madhurisama/opsbeacon/main/screenshots/dashboard.png)
+
+### Service Management
+![Service Management](https://raw.githubusercontent.com/madhurisama/opsbeacon/main/screenshots/services.png)
+
+### Incident Management
+![Incident Management](https://raw.githubusercontent.com/madhurisama/opsbeacon/main/screenshots/incidents.png)
+
+### Analytics
+![Analytics](https://raw.githubusercontent.com/madhurisama/opsbeacon/main/screenshots/analytics.png)
 
 
 ## AI-Assisted Development Experience – Code0
