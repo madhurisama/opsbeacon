@@ -158,16 +158,38 @@ The backend route tests use mocked Mongoose models. They are not a substitute fo
 
 Screenshots of the dashboard, service management, incident workflow, and analytics can be added here.
 
-## Development with AI Assistance
 
-AI-assisted development was used during the implementation and review process, including:
+## AI-Assisted Development Experience – Code0
 
-- Project foundation and backend API implementation.
-- Frontend integration and application workflows.
-- Authentication and session-security improvements.
-- Testing, debugging, and documentation review.
+Code0 was used throughout the development of OpsBeacon to assist with implementation, debugging, security improvements and testing. I reviewed the generated changes and independently verified the important application workflows.
 
-Implementation decisions and changes were reviewed and validated during development.
+### 1. Project Foundation and Architecture
+- **Code0 assistance:** Helped establish the Express application, React/Vite configuration, Tailwind CSS integration, middleware and project structure.
+- **Independent verification:** Checked the application startup, frontend linting and production build, and verified the backend health endpoint.
+- **Outcome:** Established a working MERN application foundation.
+
+### 2. Backend API and MongoDB Integration
+- **Code0 assistance:** Helped implement authentication, service management, incident management, Mongoose models, REST APIs and request validation.
+- **Independent verification:** Tested API responses, checked database connectivity and manually verified service and incident operations.
+- **Outcome:** Implemented the backend functionality for managing users, services and incidents.
+
+### 3. React Frontend Development
+- **Code0 assistance:** Helped develop reusable UI components, authentication pages, protected routes, dashboard, incident workflows and analytics.
+- **Independent verification:** Tested registration, login, navigation, service creation, incident creation, filtering and resolution in the browser.
+- **Outcome:** Delivered an interactive frontend integrated with the backend APIs.
+
+### 4. Authentication and Security Improvements
+- **Code0 assistance:** Helped strengthen session handling using HttpOnly cookies, token version checks, logout revocation and credentialed CORS.
+- **Independent verification:** Tested login, session persistence, logout and protected-route access.
+- **Outcome:** Improved authentication and session security without storing JWTs in browser local storage.
+
+### 5. Testing, Debugging and Documentation
+- **Code0 assistance:** Helped investigate integration issues, review implementation, run tests and prepare project documentation.
+- **Independent verification:** Confirmed backend tests passed (2/2), frontend lint and production build passed, health endpoint returned HTTP 200, and unauthenticated protected requests returned HTTP 401.
+- **Outcome:** Completed the main QA checks and documented known limitations.
+
+**Note:** Backend automated tests use mocked Mongoose models; they are not full database integration tests. The application was also manually tested with MongoDB Atlas.
+
 
 ## Current Scope and Limitations
 
